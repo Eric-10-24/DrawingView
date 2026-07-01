@@ -1,0 +1,67 @@
+﻿<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8" />
+    <base href="/">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Drawing View</title>
+
+    <link rel="stylesheet" href="~/lib/bootstrap/dist/css/bootstrap.css" />
+    <link rel="stylesheet" href="~/css/site.css" />
+    <link rel="icon" type="image/JPG" href="~/Images/DrawingView.JPG">
+  
+    <style>
+
+        *, *::after, *::before {
+            -webkit-user-select: none;
+            -webkit-user-drag: none;
+            -khtml-user-drag: none;
+            -khtml-user-select: none;
+            -moz-user-drag: none;
+            -moz-user-select: none;
+            -o-user-drag: none;
+            -o-user-select: none;
+            -ms-user-drag: none;
+            -ms-user-select: none;
+            user-drag: none;
+            user-select: none;
+        }
+    </style>
+
+    @RenderSection("styles", required: false)
+
+
+
+</head>
+<body>
+    <div style="background-color:rgb(62,62,62);height:30px;vertical-align:middle;position:fixed;top:0;left:0;width:100%;z-index:100">
+        <h5 style="color:white"> Drawing View</h5>
+    </div>
+    <div>
+        <div>
+            @RenderBody()
+        </div>
+        <div style="position:fixed;top:90%;width:100%;z-index:100;background-color:white;height:100%">
+            <hr />
+            <div style="text-align:center">
+            &copy; 2018 - Drawing View
+            </div>
+        </div>
+    </div>
+
+        <script src="~/lib/jquery/dist/jquery.js"></script>
+        <script src="~/lib/bootstrap/dist/js/bootstrap.js"></script>
+        <script src="~/js/site.js" asp-append-version="true"></script>
+    
+    @RenderSection("Scripts", required: false)
+
+    <script src="~/lib/core-js/client/shim.js"></script>
+    <script src="~/lib/zone.js/dist/zone.js"></script>
+    <script src="~/lib/reflect-metadata/Reflect.js"></script>
+    <script src="~/lib/systemjs/dist/system.src.js"></script>
+
+    <script src="~/js/systemjs.config.js"></script>
+   
+</body>
+
+</html>

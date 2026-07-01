@@ -1,0 +1,48 @@
+﻿<Project Sdk="Microsoft.NET.Sdk.Web">
+
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Content Remove="wwwroot\images\Circle.PNG" />
+    <Content Remove="wwwroot\images\Ellipse.PNG" />
+    <Content Remove="wwwroot\images\Heart.PNG" />
+    <Content Remove="wwwroot\images\Line.PNG" />
+    <Content Remove="wwwroot\images\Rectangle.PNG" />
+    <Content Remove="wwwroot\images\Spade.PNG" />
+    <Content Remove="wwwroot\images\Square.PNG" />
+    <Content Remove="wwwroot\images\Triangle.PNG" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <None Include="wwwroot\images\Circle.PNG" />
+    <None Include="wwwroot\images\Ellipse.PNG" />
+    <None Include="wwwroot\images\Heart.PNG" />
+    <None Include="wwwroot\images\Line.PNG" />
+    <None Include="wwwroot\images\Rectangle.PNG" />
+    <None Include="wwwroot\images\Spade.PNG" />
+    <None Include="wwwroot\images\Square.PNG" />
+    <None Include="wwwroot\images\Triangle.PNG" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.ApplicationInsights.AspNetCore" Version="3.1.0" />
+    <PackageReference Include="Newtonsoft.Json" Version="13.0.4" />
+    <PackageReference Include="OpenTelemetry.Api" Version="1.15.3" />
+    <PackageReference Include="System.Drawing.Common" Version="10.0.7" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Folder Include="Zlib.net\" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Reference Include="zlib.net">
+      <HintPath>Zlib.net\zlib.net.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+
+</Project>
